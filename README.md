@@ -27,7 +27,7 @@ The project contains five tables:
 - SQL
 
 ## Project Structure
-```SQL
+```text
 employee_management_system/
 ├── SQL/
 │   ├── 01_create_tables.sql
@@ -37,3 +37,9 @@ employee_management_system/
 ├── DATA/
 └── README.md
 ```
+## Future Improvements
+
+- Add employee search functionality
+- Implement salary update procedures
+- Add employee reports
+- Improve database documentation
