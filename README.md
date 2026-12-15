@@ -27,7 +27,7 @@ The project contains five tables:
 - SQL
 
 ## Project Structure
-```SQL
+```text
 employee_management_system/
 ├── SQL/
 │   ├── 01_create_tables.sql
