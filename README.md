@@ -43,3 +43,12 @@ employee_management_system/
 - Implement salary update procedures
 - Add employee reports
 - Improve database documentation
+
+## Project Status
+
+- Database schema created
+- Sample data inserted
+- SQL queries implemented
+- Salary history tracking added
+- Git repository initialized
+- Project published on GitHub
